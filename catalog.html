@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="Author" content="Бузинська Оксана Василівна">
+<meta name="Description" content="Каталог комп'ютерів фірми ТехноСвіт">
+<meta name="Keywords" content="каталог, комп'ютери, процесор, відеокарта">
+<title>Каталог комп'ютерів</title>
+</head>
+<body style="background:#fffbe8; font-family:Arial,sans-serif; max-width:1000px; margin:auto;">
+
+<p style="text-align:center">
+  <a href="index.html">Автор</a> |
+  <a href="company.html">Про фірму</a> |
+  <a href="catalog.html">Каталог</a> |
+  <a href="news.html">Новини</a>
+</p>
+<hr>
+
+<h1>Каталог комп'ютерів «ТехноСвіт»</h1>
+
+<a href="company.html">
+<img src="logo.svg" alt="Логотип ТехноСвіт" width="300" hspace="10" vspace="10" ismap usemap="#catmap">
+</a>
+<map name="catmap" id="catmap">
+  <area shape="rect" coords="0,0,150,120" href="index.html" alt="Автор">
+  <area shape="rect" coords="150,0,300,120" href="news.html" alt="Новини">
+</map>
+
+<p>
+Тут наведено моделі, які пропонує фірма. Ціни — у гривнях за курсом
+<abbr title="Національний банк України" id="nbu">НБУ</abbr>.
+Опис характеристик взято з <cite lang="uk" class="src">прайс-листа постачальника</cite>.
+</p>
+
+<p>
+<dfn id="cpu" title="Центральний процесор">Процесор</dfn> — головний обчислювальний пристрій комп'ютера;
+його швидкодію характеризує тактова частота.
+</p>
+
+<p>
+Девіз фірми: <q title="Слоган" id="slogan" class="quote">Потужність, яку можна дозволити</q>.
+</p>
+
+<h2>Таблиця моделей</h2>
+<table border="1" cellpadding="6" cellspacing="0">
+  <tr style="background:#ffe08a">
+    <th>Назва комп'ютера</th>
+    <th>Виробник процесора</th>
+    <th>Тактова частота, ГГц</th>
+    <th>Відеокарта</th>
+    <th>Оперативна пам'ять, ГБ</th>
+    <th>Звукова карта</th>
+    <th>Обсяг вінчестера, ГБ</th>
+  </tr>
+  <tr>
+    <td>Office One</td><td>Intel</td><td>3.2</td><td>Intel UHD 730</td><td>8</td><td>Realtek ALC897</td><td>512</td>
+  </tr>
+  <tr>
+    <td>Home Pro</td><td>AMD</td><td>3.8</td><td>NVIDIA GTX 1650</td><td>16</td><td>Realtek ALC1220</td><td>1000</td>
+  </tr>
+  <tr>
+    <td>Gamer X</td><td>Intel</td><td>4.5</td><td>NVIDIA RTX 4060</td><td>32</td><td>Creative Sound Blaster</td><td>2000</td>
+  </tr>
+  <tr>
+    <td>Studio Max</td><td>AMD</td><td>4.2</td><td>AMD Radeon RX 7600</td><td>64</td><td>ASUS Xonar</td><td>4000</td>
+  </tr>
+</table>
+
+<h2>Форма замовлення</h2>
+<form action="#" method="post">
+  <p>Назва комп'ютера: <input type="text" name="name"></p>
+  <p>Виробник процесора:
+    <select name="cpu"><option>Intel</option><option>AMD</option></select></p>
+  <p>Тактова частота (ГГц): <input type="text" name="freq"></p>
+  <p>Відеокарта: <input type="text" name="gpu"></p>
+  <p>Обсяг оперативної пам'яті (ГБ): <input type="text" name="ram"></p>
+  <p>Звукова карта: <input type="text" name="sound"></p>
+  <p>Обсяг вінчестера (ГБ): <input type="text" name="hdd"></p>
+  <p><input type="submit" value="Замовити"></p>
+</form>
+
+<h2>Приклад специфікації</h2>
+<pre lang="uk" class="spec">
+Модель:   Gamer X
+Процесор: Intel, 4.5 ГГц
+ОЗП:      32 ГБ
+Диск:     2000 ГБ
+</pre>
+
+<p>Приклад команди перевірки системи:</p>
+<code class="cmd" lang="en">systeminfo | findstr /C:"Total Physical Memory"</code>
+
+<hr>
+<address style="font-style:italic" dir="ltr">
+ТехноСвіт, м. Івано-Франківськ, вул. Навчальна, 1<br>
+Тел. (0342) 00-00-00, e-mail: <a href="mailto:sale@technosvit.example">sale@technosvit.example</a>
+</address>
+</body>
+</html>

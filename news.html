@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="Author" content="Бузинська Оксана Василівна">
+<meta name="Description" content="Новини фірми ТехноСвіт">
+<meta name="Keywords" content="новини, комп'ютери, ТехноСвіт">
+<title>Новини фірми «ТехноСвіт»</title>
+<style type="text/css" media="screen">
+  body { background:#f3ecff; font-family:Arial,sans-serif; max-width:1000px; margin:auto; }
+  .hot { background:yellow; }
+  .tag { color:#a00; }
+  .w { color:#555; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Новини «ТехноСвіт»</h1>
+  <nav>
+    <a href="index.html">Автор</a> |
+    <a href="company.html">Про фірму</a> |
+    <a href="catalog.html">Каталог</a> |
+    <a href="news.html">Новини</a>
+  </nav>
+  <img src="logo.svg" alt="Логотип ТехноСвіт" height="90" hspace="10" vspace="10" usemap="#newsmap">
+  <map name="newsmap" id="newsmap" coords="0,0,300,120" href="index.html" tabindex="1" onblur="" class="navmap">
+    <area shape="rect" coords="0,0,150,90" href="company.html" alt="Про фірму" lang="uk" onblur="" class="nav-area">
+    <area shape="rect" coords="150,0,300,90" href="catalog.html" alt="Каталог" lang="uk" onblur="" class="nav-area">
+  </map>
+</header>
+
+<div style="margin-top:10px">
+
+<section style="border:1px solid #999; padding:10px; width:65%; float:left;">
+  <h2>Останні новини</h2>
+
+  <article class="news">
+    <h3>Нова лінійка Gamer X</h3>
+    <p>Фірма запустила продаж комп'ютерів Gamer X з відеокартою
+      <mark class="hot" style="background:yellow" id="m1">RTX 4060</mark> та 32 ГБ пам'яті.
+      <ins cite="news.html" id="ins1" datetime="2026-11-20T10:00:00+02:00">Ціна знижена на 10%.</ins>
+      <span id="sp1" title="Дата публікації">20.11.2026</span>
+    </p>
+  </article>
+
+  <article class="news">
+    <h3>Нова система охолодження</h3>
+    <p>Потужність процесора вимірюють у ГГц, а споживання — у Вт: P = U·I.
+      Об'єм кеша: 2<sup class="tag" lang="en" id="sup1">10</sup> КБ.
+      Формула води для кулера: H<sub lang="en">2</sub>O.</p>
+    <p>Слово <bdo dir="rtl">комп'ютер</bdo> показано у зворотному напрямку (приклад тега bdo).</p>
+  </article>
+
+  <article class="news">
+    <h3>Довге слово у новині</h3>
+    <p>Супер<wbr class="w">комп'ютерна<wbr class="w">конфігурація<wbr class="w">з<wbr class="w">дуже<wbr class="w">довгою<wbr class="w">назвою.</p>
+    <p>Японський приклад:
+      <ruby>漢<rp>(</rp><rt style="color:red" id="rt1">kan</rt><rp>)</rp></ruby>
+      — анотація над ієрогліфом.</p>
+  </article>
+</section>
+
+<aside style="border:1px solid #999; padding:10px; width:25%; float:right; background:#fff;">
+  <h3>Анонси</h3>
+  <ul>
+    <li>01.12 — день відкритих дверей</li>
+    <li>10.12 — розпродаж ноутбуків</li>
+    <li>25.12 — новорічні знижки</li>
+  </ul>
+</aside>
+
+</div>
+
+<footer style="clear:both; padding-top:20px">
+  <hr>
+  <p>© ТехноСвіт, навчальний проєкт. Контакт: <a href="mailto:sale@technosvit.example">sale@technosvit.example</a></p>
+</footer>
+</body>
+</html>
